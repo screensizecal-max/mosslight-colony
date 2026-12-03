@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,">
+<title>Mosslight Colony — a colony sim game</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="stage">
+  <canvas id="game" width="1280" height="720" aria-label="Mosslight Colony: found a settlement, raise buildings, keep your named settlers fed and working through the seasons"></canvas>
+  <div class="bar">
+    <span class="hint">Click a building in the menu, then a tile &middot; Click a settler to give orders &middot; Space: pause &middot; F: faster &middot; B: build menu &middot; M: sound</span>
+    <span class="spacer"></span>
+    <button id="soundBtn" type="button">Sound on</button>
+    <button id="startBtn" type="button">Start / pause</button>
+  </div>
+</main>
+<p id="status" role="status" aria-live="polite"></p>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
